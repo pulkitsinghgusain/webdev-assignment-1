@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>my card</title>
+    <style>
+    body {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        margin: 1;
+    }
+    div {
+        padding-left: 10px;
+        height: 8;
+        width: 800px;
+        background-color: rgb(72, 158, 187);
+        border: 1px solid violet;
+    }
+    img {
+    width: 300px;
+    }    
+    </style>
+</head>
+
+<body>
+
+<div>
+
+    <h1>
+        Pulkit Singh Gusain
+    </h1>
+    <ul>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li>I am pursuing B.Tech in Computer Science</li>
+    </ul>
+
+    <h2>
+        Welcome to my Profile
+    </h2>
+
+    <h3>
+        About me
+    </h3>
+    <p>
+        I am a student of KRM University. I am pursuing B.Tech in Computer Science.
+    </p>
+    <img src="profile.png" />
+    <br>
+
+    <h2>
+        My projects
+    </h2>
+    <ol>
+        <li><a href="https://github.com/pulkitsinghgusain" target="_blank">Project 1: GitHub Repository</a></li>
+        <li><a href="projects.html" target="_blank">Project 2: Project</a></li>
+        <li><a href="projects.html" target="_blank">Project 3: Project</a></li>
+    </ol>
+    <h2>My Skills</h2>
+    <table border="1">
+    <tr>
+        <th>Skill</th>
+        <th>Level</th>
+    </tr>
+    <tr>
+        <td>HTML</td>
+        <td>Intermediate</td>
+    </tr>
+    <tr>
+        <td>Python</td>
+        <td>Intermediate</td>
+    </tr>
+    <tr>
+        <td>JavaScript</td>
+        <td>Beginner</td>
+    </tr>
+    </table>
+    <h2>    
+        Contact Me
+    </h2>
+ <form >
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+
+        <label for="message">Message:</label>
+        <input type="text" id="message" name="message" placeholder="Enter your message"><br><br>
+        
+        <input type="submit" value="Submit" id="submit" name="submit" required placeholder="Submit your details">
+        <br><br>
+</div>
+</body>
+</html>
